@@ -1,0 +1,2 @@
+This Feature will enable user to add student Record. This record includes student ID, height, weight and blood type. The string fields include blood type where a list of blood types are displayed for user choice.The integer fields include student ID, height and weight. In order to add a student successfully, a user needs to enter the Student ID and all the other fields. All fields are important hence needs to be filled for a successful action.
+The button, Add, can thus be clicked to add student. A message is displayed to user indicating success or failure of action
