@@ -1,0 +1,1 @@
+With this feature, you could view all medical complaints associated with a particular student by passing the student's id (sid) through the url of viewStudentComplains.php
