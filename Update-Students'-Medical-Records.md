@@ -1,2 +1,3 @@
 The user is able to update a student's records from the view all students page(Home page). 
-To update a student's information, the user needs  to When the user clicks on the update button
+To update a student's information, the user needs to click on the Update button next to the row containing the student's information. 
+A pop up will be shown containing a form with the information to be edited. The user can then edit the information they want to edit. Once done editing, the user clicks on the Update button below the form, which closes the popup. The student's information is then updated and the user is shown a pop up that tells the user about the success of the update.  
