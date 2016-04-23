@@ -1,1 +1,1 @@
-nm
+The user is able to view a specific student's details from the list of students on the Home page. To view a student's information, the user needs to click on the view more button close to specific student record in the row. A pop-up will be displayed containing a form with the extra student details such as height, weight and blood type. After viewing the page, the user can click on the close button on the pop-up to close it. Details of non-existing students can not be viewed and that is validated using the student ID
